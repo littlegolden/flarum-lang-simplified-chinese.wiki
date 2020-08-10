@@ -4,8 +4,6 @@
 
 <div align=center><a href="https://github.com/rob006-software/flarum-translations"><img src="https://img.shields.io/badge/Proudly Translated via-Robert's Weblate-important.svg"></a></div>
 
-<div align=center><p>目录：<a href="#核心及官方扩展">核心及官方扩展</a> - <a href="#friends-of-flarum-扩展">FoF 扩展</a> - <a href="#社区扩展">社区扩展</a></p></div>
-
 <div align=center>
 
 # 核心及官方扩展
