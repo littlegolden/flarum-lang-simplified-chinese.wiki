@@ -34,7 +34,7 @@
 <!-- flarum-extensions-list-stop -->
 
 
-## Friends of Flarum 扩展
+# Friends of Flarum 扩展
 
 <!-- fof-extensions-list-start -->
 
@@ -98,7 +98,7 @@
 <!-- fof-extensions-list-stop -->
 
 
-## 社区扩展
+# 社区扩展
 
 <!-- various-extensions-list-start -->
 
